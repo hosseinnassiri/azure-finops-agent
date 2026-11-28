@@ -1,5 +1,11 @@
 # 🔥 Azure FinOps Roast Bot
 
+> [!IMPORTANT]
+> **This repository has moved and is archived.** RoastBot now lives in
+> [hosseinnassiri/azure-ops-skills](https://github.com/hosseinnassiri/azure-ops-skills/tree/main/roastbot),
+> which is also its plugin marketplace: `/plugin marketplace add hosseinnassiri/azure-ops-skills`.
+> This copy gets no further updates.
+
 A rude, sarcastic AI agent that hunts cloud waste in Azure and publicly humiliates whoever owns it,
 with dollar figures, a Wall of Shame, a Savings Heroes leaderboard, and printable WANTED-poster, "what they
 said / what they did", Employee of the Month and tombstone memes. It's strictly read-only: it roasts, it never
